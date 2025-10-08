@@ -95,6 +95,10 @@ body {
     width: 100%;
 }
 
+.active::after {
+    width: 100%;
+}
+
 .btn-primary {
     background: linear-gradient(90deg, #00f3ff, #b967ff);
     transition: all 0.3s ease;
