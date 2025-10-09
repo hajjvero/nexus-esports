@@ -187,12 +187,76 @@ body {
     transform: scale(1.1);
 }
 
+.btn-primary {
+    background: linear-gradient(90deg, #00f3ff, #b967ff);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 243, 255, 0.4);
+}
+
+.input-field {
+    background: rgba(19, 19, 43, 0.7);
+    border: 1px solid #2d2d5a;
+    transition: all 0.3s ease;
+}
+
+.input-field:focus {
+    border-color: #00f3ff;
+    box-shadow: 0 0 0 2px rgba(0, 243, 255, 0.2);
+}
+
+.input-field:hover {
+    border-color: #4a4a7a;
+}
+
+.checkbox:checked {
+    background-color: #00f3ff;
+    border-color: #00f3ff;
+}
+
+.radio:checked {
+    background-color: #00f3ff;
+    border-color: #00f3ff;
+}
+
+.toggle-bg:after {
+    content: '';
+    position: absolute;
+    top: 0.125rem;
+    left: 0.125rem;
+    background: white;
+    border-radius: 50%;
+    height: 1.25rem;
+    width: 1.25rem;
+    transition: all 0.3s ease;
+}
+
+input:checked+.toggle-bg {
+    background: #00f3ff;
+}
+
+input:checked+.toggle-bg:after {
+    transform: translateX(100%);
+}
+
+.select-arrow {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='m6 8 4 4 4-4'/%3e%3c/svg%3e");
+    background-position: right 0.5rem center;
+    background-repeat: no-repeat;
+    background-size: 1.5em 1.5em;
+}
+
+
 /* Animation for fade in */
 @keyframes fadeIn {
     from {
         opacity: 0;
         transform: translateY(30px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
