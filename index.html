@@ -52,22 +52,23 @@
 <body class="font-inter">
     <!-- Navigation -->
     <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
-        <div class="container mx-auto px-6 flex justify-between items-center">
+        <div class="container mx-auto px-3 flex justify-between items-center">
             <div class="flex items-center">
                 <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
             </div>
             <div class="hidden md:flex space-x-8">
-                <button hx-get="home.html" class="nav-link" hx-target="#content">Home</button>
+                <button hx-get="home.html" class="nav-link" hx-target="#content" hx-trigger="load">Home</button>
                 <button hx-get="feature.html" class="nav-link" hx-target="#content">Features</button>
                 <button hx-get="game.html" class="nav-link" hx-target="#content">Games</button>
                 <button hx-get="team.html" class="nav-link" hx-target="#content">Teams</button>
                 <button hx-get="tournament.html" class="nav-link" hx-target="#content">Tournaments</button>
+                <button hx-get="event.html" class="nav-link" hx-target="#content">Event</button>
                 <button hx-get="contact.html" class="nav-link" hx-target="#content">Contact</button>
             </div>
             <div class="flex items-center space-x-4">
                 <a href="login.html"
                     class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</a>
-                <a href="signup.html" class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</a>
+                <a href="signup.html" class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold text-nowrap">Sign Up</a>
                 <button class="md:hidden text-xl mobile-menu-button" aria-label="bars">
                     <i class="fas fa-bars"></i>
                 </button>
@@ -77,14 +78,15 @@
 
     <!-- Mobile Menu -->
     <div class="mobile-menu hidden">
-        <button class="mobile-menu-close">
+        <button class="mobile-menu-close" aria-label="times">
             <i class="fas fa-times"></i>
         </button>
-        <button hx-get="home.html" hx-target="#content" hx-trigger="load">Home</button>
+        <button hx-get="home.html" hx-target="#content">Home</button>
         <button hx-get="feature.html" hx-target="#content">Features</button>
         <button hx-get="game.html" hx-target="#content">Games</button>
         <button hx-get="team.html" hx-target="#content">Teams</button>
         <button hx-get="tournament.html" hx-target="#content">Tournaments</button>
+        <button hx-get="event.html" hx-target="#content">Event</button>
         <button hx-get="contact.html" hx-target="#content">Contact</button>
         <div class="mt-8 flex flex-col space-y-4">
             <a href="login.html"
