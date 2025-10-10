@@ -1,12 +1,124 @@
-<section class="py-16">
-    <div class="container mx-auto px-6">
-        <div class="game-card h-80 rounded-xl overflow-hidden relative">
-            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80"
-                alt="CS:GO" class="w-full h-full object-cover">
-            <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
-                <h3 class="text-2xl font-bold mb-2">Counter-Strike 2</h3>
-                <p class="text-gray-300 mb-4">Tactical FPS by Valve</p>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="show game page">
+    <title>Nexus Esports - Show</title>
+
+    <!-- preload -->
+    <link rel="preload" href="./assets/styles.css" as="style">
+    <link rel="preload" href="./assets/all.min.css" as="style">
+
+    <!-- stylesheet -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="./assets/styles.css">
+    <link rel="stylesheet" href="./assets/all.min.css">
+
+    <!-- script -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="./assets/script.js"></script>
+</head>
+
+<body class="font-inter">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-dark-bg/80 backdrop-blur-md py-4">
+        <div class="container mx-auto px-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <h1 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="feature.html" class="nav-link">Features</a>
+                <a href="game.html" class="nav-link active">Games</a>
+                <a href="team.html" class="nav-link">Teams</a>
+                <a href="tournament.html" class="nav-link">Tournaments</a>
+                <a href="event.html" class="nav-link">Event</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="login.html"
+                    class="px-4 py-2 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</a>
+                <a href="signup.html" class="px-4 py-2 rounded-lg btn-primary text-dark-bg font-bold text-nowrap">Sign
+                    Up</a>
+                <button class="md:hidden text-xl mobile-menu-button" aria-label="bars">
+                    <i class="fas fa-bars"></i>
+                </button>
             </div>
         </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden">
+        <button class="mobile-menu-close" aria-label="times">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="index.html">Home</a>
+        <a href="feature.html">Features</a>
+        <a href="game.html">Games</a>
+        <a href="team.html">Teams</a>
+        <a href="tournament.html">Tournaments</a>
+        <a href="event.html">Event</a>
+        <a href="contact.html">Contact</a>
+        <div class="mt-8 flex flex-col space-y-4">
+            <a href="login.html"
+                class="px-6 py-3 rounded-lg bg-card-bg hover:bg-neon-blue hover:text-dark-bg transition-all duration-300">Login</a>
+            <a href="signup.html" class="px-6 py-3 rounded-lg btn-primary text-dark-bg font-bold">Sign Up</a>
+        </div>
     </div>
-</section>
+
+    <!-- Content -->
+    <section class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="game-card h-80 rounded-xl overflow-hidden relative">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1171&q=80"
+                    alt="CS:GO" class="w-full h-full object-cover">
+                <div class="game-card-content absolute bottom-0 left-0 p-6 w-full">
+                    <h3 class="text-2xl font-bold mb-2">Counter-Strike 2</h3>
+                    <p class="text-gray-300 mb-4">Tactical FPS by Valve</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-card-bg border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h2 class="text-2xl font-orbitron font-bold gradient-text">NEXUS ESPORTS</h2>
+                    <p class="text-gray-400 mt-2">The future of competitive gaming</p>
+                </div>
+                <div class="flex space-x-6">
+                    <a href="#" aria-label="twitter"
+                        class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" aria-label="discord"
+                        class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                        <i class="fab fa-discord text-xl"></i>
+                    </a>
+                    <a href="#" aria-label="instagram"
+                        class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                    <a href="#" aria-label="twitch"
+                        class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                        <i class="fab fa-twitch text-xl"></i>
+                    </a>
+                    <a href="#" aria-label="youtube"
+                        class="text-gray-400 hover:text-neon-blue transition-colors duration-300">
+                        <i class="fab fa-youtube text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Nexus Esports. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
